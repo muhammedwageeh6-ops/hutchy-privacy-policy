@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hutchy Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1a1c1e; --muted:#5b6570; --bg:#ffffff; --card:#f6f8fa; --border:#e3e8ee; --accent:#2f6f4f; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e8eaed; --muted:#a7b0ba; --bg:#0f1214; --card:#171b1f; --border:#2a3138; --accent:#7cc4a0; } }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; -webkit-text-size-adjust: 100%; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 24px 18px 64px; }
+  header { border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 24px; }
+  h1 { font-size: 1.6rem; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .updated { color: var(--muted); font-size: 0.9rem; margin: 0; }
+  h2 { font-size: 1.15rem; margin: 28px 0 8px; color: var(--accent); }
+  p, li { font-size: 1rem; }
+  ul { padding-left: 20px; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  code { background: var(--card); border: 1px solid var(--border); border-radius: 5px; padding: 1px 5px; font-size: 0.9em; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; margin: 18px 0; }
+  footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Hutchy Privacy Policy</h1>
+    <p class="updated">Last updated: 29 November 2026</p>
+  </header>
+
+  <p>Hutchy ("Hutchy", "the app") is an offline-first Android application for managing a pantry, tracking food expiry dates, viewing nutrition information, saving favorites and scan history, and browsing a local recipe catalog. This Privacy Policy explains what information the app handles, how it is used, and the choices available to you.</p>
+
+  <h2>Information We Collect</h2>
+  <p>Hutchy does <strong>not</strong> ask you to create an account, and it does <strong>not</strong> collect your name, email address, phone number, precise location, contacts, or payment information.</p>
+  <p>The app processes the following information:</p>
+  <ul>
+    <li><strong>Pantry items you create</strong> — product barcode, product name, brand, product image URL, quantity, storage location, category, and expiry date.</li>
+    <li><strong>Favorites</strong> — the products and recipes you choose to save.</li>
+    <li><strong>Scan history</strong> — barcodes you scan and the time of each scan.</li>
+    <li><strong>Preferences</strong> — dietary preferences, allergens to avoid, measurement units (metric/imperial), expiry reminder lead time, language, and theme.</li>
+    <li><strong>Notification history</strong> — in-app records of expiry reminders generated on your device.</li>
+  </ul>
+  <p>All of this information is stored locally on your device (see "Local Storage and Offline Data").</p>
+
+  <h2>How We Use Information</h2>
+  <p>Information is used only to provide the app's functionality on your device, including:</p>
+  <ul>
+    <li>Displaying your pantry, products, favorites, scan history, and recipes.</li>
+    <li>Calculating expiry status and "expiring soon" / "expired" indicators.</li>
+    <li>Generating local expiry reminders and notifications.</li>
+    <li>Remembering your preferences, language, and theme.</li>
+    <li>Looking up product information by barcode through Open Food Facts.</li>
+  </ul>
+  <p>Hutchy does not use your information for advertising, profiling, or analytics.</p>
+
+  <h2>Local Storage and Offline Data</h2>
+  <p>Hutchy stores the information described above in a local database (Room/SQLite) inside the app's private storage. Pantry data, favorites, scan history, preferences, and notification history are <strong>not</strong> transmitted to any Hutchy server. Hutchy does not operate a backend service.</p>
+  <p>Recipes are bundled with the app and are available offline. Product information retrieved from Open Food Facts is cached locally so previously viewed products can be accessed offline.</p>
+
+  <h2>Third-Party Services</h2>
+  <p>Hutchy does not integrate any analytics, advertising, crash-reporting, or tracking SDKs. The only external network service the app contacts is Open Food Facts, described below.</p>
+
+  <h3>Open Food Facts integration</h3>
+  <p>When you scan or look up a product barcode, Hutchy sends a request to the public Open Food Facts API (<code>https://world.openfoodfacts.org/</code>) to retrieve product information. The request includes:</p>
+  <ul>
+    <li>The <strong>barcode</strong> being looked up.</li>
+    <li>A <strong>language code</strong> (for example <code>en</code> or <code>ar</code>) so the service returns names and text in your selected language.</li>
+    <li>A standard <code>User-Agent</code> header identifying the app (for example <code>Hutchy/1.0.0 (Android; contact@hutchy.app)</code>).</li>
+  </ul>
+  <p>The request does <strong>not</strong> include your name, email, account, precise location, pantry contents, or any other personal identifier. Open Food Facts processes requests under its own privacy policy, which is available at <code>https://world.openfoodfacts.org/privacy</code>.</p>
+  <p>Product images displayed in the app are loaded from image URLs returned by Open Food Facts or bundled with the app; image requests are made to the relevant image host.</p>
+
+  <h2>Camera and Barcode Scanning</h2>
+  <p>Hutchy uses the device camera <strong>only</strong> to detect barcodes. Camera frames are processed on-device by ML Kit barcode scanning to read the barcode value. Frames are <strong>not</strong> stored, saved to your photo library, or uploaded to any server. Only the decoded barcode string is used, and it is cached locally as part of the product or scan history.</p>
+  <p>The camera permission is optional and is requested only when you open the scanner. The app can still be used without granting camera access.</p>
+
+  <h2>Notifications</h2>
+  <p>If you enable notifications, Hutchy may post local notifications about pantry items that are expiring soon or have expired. These notifications are generated on your device and may include the product name and expiry information. They do not contain personal identifiers and are not sent to any server. You can disable notifications at any time in the app's Settings or in Android system settings.</p>
+
+  <h2>Data Retention and Deletion</h2>
+  <p>Your data remains on your device until you delete it or uninstall the app. You can delete individual pantry items, favorites, and scan history entries in the app, and you can clear all app data through Android system settings. Uninstalling the app removes its local database and preferences from the device.</p>
+
+  <h2>Data Security</h2>
+  <p>Hutchy keeps your data in the app's private local storage and uses HTTPS for requests to Open Food Facts. No method of storage or transmission is completely secure, and Hutchy cannot guarantee absolute security. You are responsible for keeping your device and its lock screen secure.</p>
+
+  <h2>Children's Privacy</h2>
+  <p>Hutchy is not directed to children under the age of 13 and does not knowingly collect personal information from children. The app does not require an account or any identifying information.</p>
+
+  <h2>Changes to This Policy</h2>
+  <p>Hutchy may update this Privacy Policy from time to time. The current version will always be available at the URL where this page is published, with a new "Last updated" date when it changes.</p>
+
+  <h2>Contact Information</h2>
+  <div class="card">
+    <p>If you have questions about this Privacy Policy or the app's data practices, contact:</p>
+    <p><strong>Hutchy</strong> — <a href="mailto:contact@hutchy.app">contact@hutchy.app</a></p>
+  </div>
+
+  <footer>Hutchy · com.hutchy.app · Offline-first pantry, recipes &amp; food expiry.</footer>
+</div>
+</body>
+</html>
