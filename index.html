@@ -68,10 +68,10 @@
   <ul>
     <li>The <strong>barcode</strong> being looked up.</li>
     <li>A <strong>language code</strong> (for example <code>en</code> or <code>ar</code>) so the service returns names and text in your selected language.</li>
-    <li>A standard <code>User-Agent</code> header identifying the app (for example <code>Hutchy/1.0.0 (Android; contact@hutchy.app)</code>).</li>
+    <li>A standard <code>User-Agent</code> header identifying the app (for example <code>Hutchy/1.0.0 (Android; hutchy477@gmail.com)</code>).</li>
   </ul>
   <p>The request does <strong>not</strong> include your name, email, account, precise location, pantry contents, or any other personal identifier. Open Food Facts processes requests under its own privacy policy, which is available at <code>https://world.openfoodfacts.org/privacy</code>.</p>
-  <p>Product images displayed in the app are loaded from image URLs returned by Open Food Facts or bundled with the app; image requests are made to the relevant image host.</p>
+  <p>Product images displayed in the app are loaded over HTTPS from the Open Food Facts image host <code>images.openfoodfacts.org</code> (for example <code>https://images.openfoodfacts.org/images/products/...</code>). Recipe images are bundled inside the app and are not downloaded. Apart from the Open Food Facts API and its image host, the app does not contact any other external server; the Privacy Policy page itself is opened in your browser only when you tap the link in Settings.</p>
 
   <h2>Camera and Barcode Scanning</h2>
   <p>Hutchy uses the device camera <strong>only</strong> to detect barcodes. Camera frames are processed on-device by ML Kit barcode scanning to read the barcode value. Frames are <strong>not</strong> stored, saved to your photo library, or uploaded to any server. Only the decoded barcode string is used, and it is cached locally as part of the product or scan history.</p>
@@ -95,7 +95,7 @@
   <h2>Contact Information</h2>
   <div class="card">
     <p>If you have questions about this Privacy Policy or the app's data practices, contact:</p>
-    <p><strong>Hutchy</strong> — <a href="mailto:contact@hutchy.app">contact@hutchy.app</a></p>
+    <p><strong>Hutchy</strong> — <a href="mailto:hutchy477@gmail.com">hutchy477@gmail.com</a></p>
   </div>
 
   <footer>Hutchy · com.hutchy.app · Offline-first pantry, recipes &amp; food expiry.</footer>
